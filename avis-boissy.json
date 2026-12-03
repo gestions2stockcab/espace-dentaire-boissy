@@ -1,7 +1,14 @@
 {
  "rating": 4.8,
- "count": 522,
+ "count": 523,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "Très bien. J’ai eu la remplaçante du Dr Bouaziz et j’ai été très bien prise en charge",
+   "author": "laetitia fathallah",
+   "date": "2026-12-02T09:26:11.899089Z",
+   "authorUrl": null
+  },
   {
    "rating": 5,
    "text": "Rien à dire, prise en charge rapide.\nBon accueil et super dentiste pour ma fille, très patiente et agréable.",
@@ -36,14 +43,7 @@
    "author": "Sophie Guillemot",
    "date": "2026-10-12T16:18:44.331615Z",
    "authorUrl": null
-  },
-  {
-   "rating": 5,
-   "text": "Explications claires\nUn grand professionnalisme qu’on salue\nUn grand merci",
-   "author": "jocelyne allouche",
-   "date": "2026-10-08T15:50:27.800091Z",
-   "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-02T03:39:45+00:00"
+ "updatedAt": "2026-12-03T03:12:03+00:00"
 }
