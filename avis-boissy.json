@@ -4,6 +4,13 @@
  "reviews": [
   {
    "rating": 5,
+   "text": "C’était de loin la meilleure expérience chez un dentiste après avoir longtemps souffert d’une véritable phobie dentaire. Le Dr  Noah Encaoua est extrêmement compétent, doux et à l’écoute : il a su me rassurer avec patience et m’aider à surmonter ma peur. C’est un praticien consciencieux, passionné par son métier et très professionnel, qui prend le temps d’expliquer les soins dans un cadre rassurant et soigné. Je le recommande les yeux fermés",
+   "author": "Soumaya Tahri",
+   "date": "2026-12-17T19:04:43.470737Z",
+   "authorUrl": null
+  },
+  {
+   "rating": 5,
    "text": "Très bien. J’ai eu la remplaçante du Dr Bouaziz et j’ai été très bien prise en charge",
    "author": "laetitia fathallah",
    "date": "2026-12-02T09:26:11.899089Z",
@@ -36,14 +43,7 @@
    "author": "Makinho",
    "date": "2026-10-23T13:44:35.514036Z",
    "authorUrl": null
-  },
-  {
-   "rating": 5,
-   "text": "Ce n'est pas un lieu où on se rend de gaité de coeur, pourtant la bienveillance et la compétence sont bien présentes tout au long du parcours, de l'accueil jusqu'aux soins. On en ressort soulagé et prêt à y retourner si nécessaire. Une parenthèse aussi chaleureuse qu'agréable ce qui est un tour de force lorsqu'on parle d'un cabinet dentaire 😉",
-   "author": "Sophie Guillemot",
-   "date": "2026-10-12T16:18:44.331615Z",
-   "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-18T20:07:28+00:00"
+ "updatedAt": "2026-12-19T00:54:31+00:00"
 }
