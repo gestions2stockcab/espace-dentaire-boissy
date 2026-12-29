@@ -1,7 +1,14 @@
 {
  "rating": 4.8,
- "count": 529,
+ "count": 530,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "Personnel adorable et au petit soin qui m'a réconcilié avec ma phobie du dentiste mention spéciale au docteur LALOUM qui est très douce et a l'écoute une perle rare merci beaucoup",
+   "author": "Delphine Douis",
+   "date": "2026-12-29T11:20:46.091680Z",
+   "authorUrl": null
+  },
   {
    "rating": 5,
    "text": "C’était de loin la meilleure expérience chez un dentiste après avoir longtemps souffert d’une véritable phobie dentaire. Le Dr  Noah Encaoua est extrêmement compétent, doux et à l’écoute : il a su me rassurer avec patience et m’aider à surmonter ma peur. C’est un praticien consciencieux, passionné par son métier et très professionnel, qui prend le temps d’expliquer les soins dans un cadre rassurant et soigné. Je le recommande les yeux fermés",
@@ -36,14 +43,7 @@
    "author": "Audrey Ravel",
    "date": "2026-11-03T13:13:53.536219Z",
    "authorUrl": null
-  },
-  {
-   "rating": 5,
-   "text": "Excellent cabinet dentaire. L'accueil est parfait, la directrice est très bien et ma dentiste le Docteur Laloum est parfaite. J'ai eu des rdv pendant 7 mois et je n'ai jamais rien eu à dire. Je recommande fortement.",
-   "author": "Makinho",
-   "date": "2026-10-23T13:44:35.514036Z",
-   "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-29T07:42:44+00:00"
+ "updatedAt": "2026-12-29T17:34:28+00:00"
 }
